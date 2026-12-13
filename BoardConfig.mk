@@ -136,5 +136,5 @@ BOARD_CUSTOM_MKBOOTIMG = $(DEVICE_PATH)/tools/mkbootimg-dt $(HOST_OUT_EXECUTABLE
 BOARD_RAMDISK_USE_LZMA := true
 
 # PitchBlack Recovery Project
-MAINTAINER := "batuhantrkgl"
+MAINTAINER := batuhantrkgl
 PB_DISABLE_DEFAULT_TREBLE_COMP := true
